@@ -1,0 +1,57 @@
+.line {
+    width: 80px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+}
+
+.line.bg-white {
+    background-color: white !important;
+}
+
+.card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.card-text{
+    text-align: center;
+}
+
+.card-body{
+    color: black;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+.btn-outline-light:hover {
+    background-color: white;
+    color: #212529;
+}
+
+@media (max-width: 768px) {
+    .line {
+        width: 50px;
+    }
+    
+    .display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .display-5 {
+        font-size: 2rem;
+    }
+}
+

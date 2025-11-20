@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <!-- BARRA DE NAVEGACION -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand" href="#"><span class="fw-bold">Leonardo Zink</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                        <a class="nav-link active" href="#portfolio">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#sobremi">Sobre mi</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- SECCION: Sobre mi -->
+         <section class="d-flex flex-column align-items-center py-5 bg-primary-subtle gap-3">
+            <img src="./img/avataaars.svg" alt="avatar perfil" width="180px">
+            <h1 class="fw-bolder display-4">Leonardo Zink</h1>
+            <!-- Estrella -->
+            <div class="d-flex align-items-center gap-2">
+               <div class="line"></div>
+                <i class="fa-solid fa-star"></i>
+                <div class="line"></div> 
+            </div>   
+            <p>Maquetador Web - Entusiaste - Autodidacta</p>
+         </section>
+
+
+         <!-- SECCION: Portfolio -->
+          <section class="container py-5" id="portfolio">
+
+            <h2 class="fw-bolder display-5 text-center">Portfolio</h2>
+            <!-- Estrella -->
+            <div class="d-flex align-items-center gap-2 justify-content-center py-3">
+               <div class="line"></div>
+                <i class="fa-solid fa-star"></i>
+                <div class="line"></div> 
+            </div> 
+
+            <div class="row row-gap-5">
+                <!-- TARJETA 1 -->
+                <article class="col-12 col-md-6 col-lg-4" data-bs-toggle="modal" data-bs-target="#modalLemonPie">
+                    <div class="card">
+                        <img src="./img/lemon-pie.jpeg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                            <h3 class="card-text">Lemon Pie</h3>
+                            </div>
+                    </div>
+                </article>
+                <!-- FIN TARJETA 1 -->
+
+                <!-- TARJETA 2 -->
+                <article class="col-12 col-md-6 col-lg-4" data-bs-toggle="modal" data-bs-target="#modalBatman">
+                    <div class="card">
+                        <img src="./img/CVBatman.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                            <h3 class="card-text">CV Batman</h3>
+                            </div>
+                    </div>
+                </article>
+                <!-- FIN TARJETA 2 -->
+
+                <!-- TARJETA 3 -->
+                <article class="col-12 col-md-6 col-lg-4" data-bs-toggle="modal" data-bs-target="#modalSupers">
+                    <div class="card">
+                        <img src="./img/super.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                            <h3 class="card-text">Supers</h3>
+                            </div>
+                    </div>
+                </article>
+                <!-- FIN TARJETA 3 -->
+
+                <!-- TARJETA 4 -->
+                <article class="col-12 col-md-6 col-lg-4" data-bs-toggle="modal" data-bs-target="#modalPetshop">
+                    <div class="card">
+                        <img src="./img/petshop.jpeg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                            <h3 class="card-text">Pet Shop</h3>
+                            </div>
+                    </div>
+                </article>
+                <!-- FIN TARJETA 4 -->
+
+                <!-- TARJETA 5 -->
+                <article class="col-12 col-md-6 col-lg-4" data-bs-toggle="modal" data-bs-target="#modalPizza">
+                    <div class="card">
+                        <img src="./img/piza.jpeg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                            <h3 class="card-text">Pizzeria</h3>
+                            </div>
+                    </div>
+                </article>
+                <!-- FIN TARJETA 5 -->
+
+                <!-- TARJETA 6 -->
+                <article class="col-12 col-md-6 col-lg-4" data-bs-toggle="modal" data-bs-target="#modalGameshop">
+                    <div class="card">
+                        <img src="./img/gameshop.jpeg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                            <h3 class="card-text">Game Shop</h3>
+                            </div>
+                    </div>
+                </article>
+                <!-- FIN TARJETA 6 -->
+            </div>
+
+
+
+
+            <!-- MODALES -->
+
+            <!-- Modal Tarjeta 1-->
+            <article>
+                <div class="modal fade" id="modalLemonPie" tabindex="-1" aria-labelledby="modalLemonPie" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Sitio Lemon Pie</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <h4>Lemon Pie</h4>
+                        <!-- Estrella -->
+                        <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
+                            <div class="line"></div>
+                            <i class="fa-solid fa-star"></i>
+                            <div class="line"></div> 
+                        </div>
+                        <img src="./img/lemon-pie.jpeg" class="img-fluid w-50" alt="Lemon Pie">
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+
+                        <a href="https://leozink22.github.io/C5S---Clasico-Lemon-Pie/"target="_blank" class="btn btn-primary">
+                            Visitar sitio
+                        </a>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </article>
+            <!-- Fin Modal Tarjeta 1 -->
+
+            <!-- Modal Tarjeta 2-->
+            <article>
+                <div class="modal fade" id="modalBatman" tabindex="-1" aria-labelledby="modalBatman" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Sitio CV Batman</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <h4>CV Batman</h4>
+                        <!-- Estrella -->
+                        <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
+                            <div class="line"></div>
+                            <i class="fa-solid fa-star"></i>
+                            <div class="line"></div> 
+                        </div>
+                        <img src="./img/CVBatman.png" class="img-fluid w-50" alt="CV Batman">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="https://leozink22.github.io/C22S---CV-Batman---con-SASS/"target="_blank" class="btn btn-primary">
+                            Visitar sitio
+                        </a>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </article>
+            <!-- Fin Modal Tarjeta 2 -->
+
+            <!-- Modal Tarjeta 3-->
+            <article>
+                <div class="modal fade" id="modalSupers" tabindex="-1" aria-labelledby="modalSupers" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Sitio Supers</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <h4>Supers</h4>
+                        <!-- Estrella -->
+                        <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
+                            <div class="line"></div>
+                            <i class="fa-solid fa-star"></i>
+                            <div class="line"></div> 
+                        </div>
+                        <img src="./img/super.png" class="img-fluid w-50" alt="Supers">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="https://leozink22.github.io/C17S---Heroes-4---Pseudoselectores/"target="_blank" class="btn btn-primary">
+                            Visitar sitio
+                        </a>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </article>
+            <!-- Fin Modal Tarjeta 3 -->
+
+            <!-- Modal Tarjeta 4-->
+            <article>
+                <div class="modal fade" id="modalPetshop" tabindex="-1" aria-labelledby="modalPetshop" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Sitio Petshop</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <h4>Petshop</h4>
+                        <!-- Estrella -->
+                        <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
+                            <div class="line"></div>
+                            <i class="fa-solid fa-star"></i>
+                            <div class="line"></div> 
+                        </div>
+                        <img src="./img/petshop.jpeg" class="img-fluid w-50" alt="Petshop">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="https://leozink22.github.io/C18S---Petshop---Pseudoselectores/"target="_blank" class="btn btn-primary">
+                            Visitar sitio
+                        </a>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </article>
+            <!-- Fin Modal Tarjeta 4 -->
+
+            <!-- Modal Tarjeta 5-->
+            <article>
+                <div class="modal fade" id="modalPizza" tabindex="-1" aria-labelledby="modalPizza" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Sitio Pizzeria</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <h4>Pizzeria</h4>
+                        <!-- Estrella -->
+                        <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
+                            <div class="line"></div>
+                            <i class="fa-solid fa-star"></i>
+                            <div class="line"></div> 
+                        </div>
+                        <img src="./img/piza.jpeg" class="img-fluid w-50" alt="Pizza">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="https://leozink22.github.io/C11S---Pizza/"target="_blank" class="btn btn-primary">
+                            Visitar sitio
+                        </a>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </article>
+            <!-- Fin Modal Tarjeta 5 -->
+
+            <!-- Modal Tarjeta 6-->
+            <article>
+                <div class="modal fade" id="modalGameshop" tabindex="-1" aria-labelledby="modalGameshop" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Sitio Game Shop</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <h4>Game Shop</h4>
+                        <!-- Estrella -->
+                        <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
+                            <div class="line"></div>
+                            <i class="fa-solid fa-star"></i>
+                            <div class="line"></div> 
+                        </div>
+                        <img src="./img/gameshop.jpeg" class="img-fluid w-50" alt="Game Shop">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="https://leozink22.github.io/C25S---Gameshop/"target="_blank" class="btn btn-primary">
+                            Visitar sitio
+                        </a>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </article>
+            <!-- Fin Modal Tarjeta 6 -->
+            </section>
+
+            <!-- SECCION: Sobre Mi -->
+            <section class="py-5 bg-primary" id="sobremi">
+                <div class="container">
+                    <h2 class="fw-bolder display-5 text-center text-white">SOBRE MÍ</h2>
+                    <!-- Estrella -->
+                    <div class="d-flex align-items-center gap-2 justify-content-center py-3">
+                        <div class="line bg-white "></div>
+                        <i class="fa-solid fa-star text-white"></i>
+                        <div class="line bg-white"></div> 
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-md-10 col-lg-8">
+                            <div class="row text-white">
+                                <div class="col-12 col-md-6 mb-3 mb-md-0">
+                                    <p>
+                                        Soy una persona creativa y con ansias de aprender. Tengo conocimientos de HTML, CSS y Bootstrap, 
+                                        lo que me permite crear sitios web modernos y responsivos con una base sólida en desarrollo frontend.
+                                    </p>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <p>
+                                        Me apasiona el diseño web y la experiencia de usuario. Estoy constantemente aprendiendo nuevas 
+                                        tecnologías y mejores prácticas para desarrollar proyectos web cada vez más profesionales y funcionales.
+                                    </p>
+                                </div>
+                            </div>
+                                
+                            <div class="text-center mt-4">
+                                <button class="btn btn-outline-light btn-lg">
+                                    <i class="fa-solid fa-download me-2"></i>Descargar CV
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- SECCION: Contactame -->
+            <section class="py-5" id="contacto">
+                <div class="container">
+                    <h2 class="fw-bolder display-5 text-center">CONTÁCTAME</h2>
+                    <!-- Estrella -->
+                    <div class="d-flex align-items-center gap-2 justify-content-center py-3">
+                        <div class="line"></div>
+                        <i class="fa-solid fa-star"></i>
+                        <div class="line"></div> 
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-md-10 col-lg-8">
+                            <form>
+                            <!-- Nombre Completo -->
+                            <div class="mb-4">
+                                <input type="text" class="form-control form-control-lg border-0 border-bottom rounded-0" id="nombreCompleto" placeholder="Nombre Completo">
+                            </div>
+
+                            <!-- Email -->
+                            <div class="mb-4">
+                                <input type="email" class="form-control form-control-lg border-0 border-bottom rounded-0" id="email" placeholder="Email">
+                            </div>
+
+                            <!-- Número de Teléfono -->
+                            <div class="mb-4">
+                                <input type="tel" class="form-control form-control-lg border-0 border-bottom rounded-0" id="telefono" placeholder="Número de Teléfono">
+                            </div>
+
+                            <!-- Mensaje -->
+                            <div class="mb-4">
+                                <textarea class="form-control form-control-lg border-0 border-bottom rounded-0" id="mensaje" rows="5" placeholder="Mensaje"></textarea>
+                            </div>
+
+                            <!-- Botón Enviar -->
+                            <div>
+                                <button type="submit" class="btn btn-primary btn-lg">Enviar</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="bg-dark text-white">
+    <!-- SECCION: Superior Footer -->
+    <div class="py-5">
+        <div class="container">
+            <div class="row text-center">
+                <!-- Columna 1: Mi lugar -->
+                <div class="col-12 col-md-4 mb-4 mb-md-0">
+                    <h4 class="fw-bold mb-3">MI LUGAR</h4>
+                    <p class="mb-0">Santa Rosa</p>
+                    <p>La Pampa</p>
+                </div>
+
+                <!-- Columna 2: Sigamos conectados -->
+                <div class="col-12 col-md-4 mb-4 mb-md-0">
+                    <h4 class="fw-bold mb-3">SIGAMOS CONECTADOS</h4>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="https://www.facebook.com/leo.zink.50" class="btn btn-outline-light rounded-circle" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/leoo_zink" class="btn btn-outline-light rounded-circle" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/leonardo-zink-5b971137a" class="btn btn-outline-light rounded-circle" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/leozink22" class="btn btn-outline-light rounded-circle" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna 3: Sobre mi -->
+                <div class="col-12 col-md-4">
+                    <h4 class="fw-bold mb-3">SOBRE MÍ</h4>
+                    <p>
+                        Soy una persona creativa y con ansias de aprender. Tengo conocimientos de HTML, CSS y Bootstrap.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCION: Inferior footer (Copyrigth) -->
+    <div class="bg-darker py-3" style="background-color: #1a1a1a;">
+        <div class="container">
+            <p class="text-center mb-0 small">Copyright © Mi sitio 2021</p>
+        </div>
+    </div>
+
+    </footer>
+
+  <script src="./js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
